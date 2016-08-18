@@ -1,1 +1,3 @@
-Welcome to the FriceEngine wiki!
+### Welcome to the FriceEngine wiki!
+
+See API reference.
